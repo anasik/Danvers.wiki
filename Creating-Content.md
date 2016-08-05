@@ -16,6 +16,21 @@ So naturally, a post about your pet beagle that you created on 29th February 201
 All posts would be automatically listed in the blog feed, and any post is individually accessible as a page at `example.com/?post=post-title`
 So in my demo, a post titled "First post" is accessible at `http://anasismail.com/others/Danvers/?post=First%20post`
 
+## Post metadata
+There'd always be cases when people would want to post twice on the same day and give both posts the same title. I understand that this doesn't make any sense, but there should still be a way to get around this. Right? And what about the author and category archives I promised?
+
+That's exactly where the metadata comes in. The XML frontmatter, enclosed in the Danvers tags; `@_#_metadata_#_@` and `#_@_metadata_@_#` is where you can list your posts categories, the name of its author, and the title to be displayed. Obviously, if there's a title defined in the metadata, it's going to be displayed instead of the title in the filename. The permalinks however remain unchanged. 
+
+Take a look at [this sample post.](https://github.com/anasik/Danvers/blob/master/content/posts/2016-09-12.First%20post.html) 
+
+See how all of contents between the opening metadata tag (`@_#_metadata_#_@`) and the closing tag (`#_@_metadata_@_#`) are not [displayed on the site](http://anasismail.com/others/Danvers/?post=First%20post)?
+
+The title defined in the filename is "First post" while the title defined in the metadata is "First Damn Post," and that is what's shown on the blog. However, if you notice, the url still depends on the title in the filename, and this separation is what allows for custom permalinks. 
+
+Other than that, it's pretty clear that an `<author>` tag defines the author name, while all `<categories>` tags that are part of the `<category>` tag are all post categories.
+
+***_A post may or may not have metadata tags, and in the event that it does, a user doesn't necessarily have to define all 3 things. It's perfectly okay to define an author but not define a custom title for example._***
+
 # Pages
 Any file that is present in "content/pages" is considered a single, independent page. And all content within the file, except for the metadata(_if any_), is going to be displayed in the page "container". Danvers supports pages created using HTML, Markdown and Textile. 
 
