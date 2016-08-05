@@ -33,3 +33,5 @@ So a page named "About" that is created using textile would be named:
     About.textile
 
 ***_Danvers is about as case-sensitive as the operating system it is hosted on. It is safe to assume that in most cases page/post names would be case-sensitive_***
+
+about.html is NOT the same as About.html and certainly not the same as about.HTML.
