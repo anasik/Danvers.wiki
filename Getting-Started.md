@@ -11,6 +11,7 @@ If you cloned the repo, all the files in the Danvers folder would need to be cop
 To immediately start using Danvers, all you really need to do is open "includes/variables.php" in your favorite text-editor(_mine is vim_), and change the variable named $homeURL to wherever the site is hosted. 
 
 For example, for my demo, the line looks like:
+
 $homeURL = "http://anasismail.com/others/Danvers/";
 
 Once you've done this, your site is pretty much functional. Yes, it has a few stupid sample pages and posts, but those can be simply deleted. Just delete all the files from:
