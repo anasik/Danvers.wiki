@@ -7,8 +7,10 @@ Obviously, the file extension is very important here.
 * Markdown files must end in `.md` or `.MD` or `.markdown` or `.MARKDOWN`
 
 All posts need to be named according to this convention:
+
     YYYY-MM-DD.Post Title.MARKUP
 So naturally, a post about your pet beagle that you created on 29th February 2016, using markdown, would be named:
+
     2016-02-29.Moi Awesome Beagle.md
 
 All posts would be automatically listed in the blog feed, and any post is individually accessible as a page at `example.com/?post=post-title`
@@ -23,9 +25,11 @@ Obviously, the file extension is very important here.
 * Markdown files must end in `.md` or `.MD` or `.markdown` or `.MARKDOWN`
 
 All pages need to be named according to this convention:
+
     Page Name.MARKUP
 
 So a page named "About" that is created using textile would be named:
+
     About.textile
 
 ***_Danvers is about as case-sensitive as the operating system it is hosted on. It is safe to assume that in most cases page/post names would be case-sensitive_***
