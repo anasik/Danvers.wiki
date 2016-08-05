@@ -12,7 +12,7 @@ To immediately start using Danvers, all you really need to do is open "includes/
 
 For example, for my demo, the line looks like:
 
-$homeURL = "http://anasismail.com/others/Danvers/";
+    $homeURL = "http://anasismail.com/others/Danvers/";
 
 Once you've done this, your site is pretty much functional. Yes, it has a few stupid sample pages and posts, but those can be simply deleted. Just delete all the files from:
 * content/pages
