@@ -9,6 +9,7 @@
 * `@_#_postauthor_#_@` - For use on blog-related templates in themes. Gets and prints the post author.
 * `@_#_postcontent_#_@` - For use on blog-related templates in themes. Gets and prints the post content.
 * `@_#_ajaxcomment_#_@` - For use in comment-form templates in themes. Fetches an ajax powered comment-posting button.
+* `@_#_comments_#_@` - For use in single-post templates. Fetches comments for post.
 * `@_#_date_#_@` - For use in comment-form templates in themes. Gets and prints the comment's date.
 * `@_#_name_#_@` - For use in comment-form templates in themes. Gets and prints the commenter's name.
 * `@_#_email_#_@` - For use in comment-form templates in themes. Gets and prints the commenter's email.
