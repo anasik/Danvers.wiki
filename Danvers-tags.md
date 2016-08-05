@@ -14,4 +14,4 @@
 * `@_#_email_#_@` - For use in templates in themes. Gets and prints the commenter's email.
 * `@_#_title_#_@` - For use in templates in themes. Gets and prints the comment's title.
 * `@_#_content_#_@` - For use in templates in themes. Gets and prints the comment's content.
-* `@_#_metadata_#_@ and #_@_metadata_@_#` - Used in post files to enclose XML front-matter that defines post metadata. 
+* `@_#_metadata_#_@` and `#_@_metadata_@_#` - Used in post files to enclose XML front-matter that defines post metadata. 
