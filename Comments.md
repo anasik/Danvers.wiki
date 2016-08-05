@@ -1,5 +1,6 @@
 I assure you, they do work. All comments are stored as JSON files in the content/comments folder. 
 Any comments that happen to be present in the "approved" folder, would naturally show up right below the posts they belong to.
+Everytime someone comments, their comment would be stored in the comments folder, awaiting approval. It's totally upto you to decide whether or not they deserve to be moved to the "approved" folder.
 
 ## What's with them weird names?
 Uh. Well, you see, the naming convention for comments is:
